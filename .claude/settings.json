@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-arabic-bidi": {
+      "source": { "source": "github", "repo": "amElnagdy/claude-arabic-bidi" }
+    }
+  },
+  "enabledPlugins": {
+    "arabic-bidi@claude-arabic-bidi": true
+  }
+}
